@@ -13,6 +13,8 @@ Materiały z laboratoriów: notebooki, skrypty i małe pliki przykładowe.
 - `lab_05` — wstęp do Apache Spark / PySpark (lokalnie lub Docker)
 - `lab_06` — PySpark DataFrames (CSV, agregacje, Parquet)
 - `lab_07` — Delta Lakehouse / medallion (Bronze→Silver), Spark SQL, Time Travel
+- `lab_08` — Delta Gold, SCD2, OPTIMIZE/VACUUM, DuckDB
+- `lab_09` — Kafka + Structured Streaming → Delta
 - `projekt_inspiracje_2026.md` — inspiracje do projektu zaliczeniowego
 
 ## Środowiska
@@ -59,5 +61,22 @@ pip install -r lab_07/requirements_delta.txt
 
 Rekomendacja kursu: Codespaces / Docker (`lab_07/docker-compose.yml`).  
 Notatnik: `lab_07/01_delta_lakehouse_medallion.ipynb`. Opis: `lab_07/readme.md`.
+
+### Lab 8 (Gold / SCD2 / DuckDB) — to samo środowisko co Lab 7
+
+Notatnik: `lab_08/02_delta_warehouse_scd2_duckdb.ipynb`.  
+Ciągłość Silver: `lab_08/bootstrap_silver.py` (wspólny katalog `lakehouse_data/`).  
+Opis: `lab_08/readme.md`. Docker: `lab_08/docker-compose.yml` (obraz z Lab 7).
+
+### Lab 9 (Kafka + Structured Streaming) — Docker
+
+```powershell
+cd lab_09
+docker compose up -d --build
+```
+
+Notatnik: `lab_09/01_kafka_structured_streaming.ipynb` (http://localhost:8888).  
+Kafka UI: http://localhost:8080. Opis: `lab_09/readme.md`.  
+Pakiety (gdy bez Dockera): `pip install -r lab_09/requirements_streaming.txt`.
 
 Duże pliki CSV, Parquet i katalogi lakehouse są w `.gitignore`. Zostają lokalnie i nie wchodzą do repozytorium.

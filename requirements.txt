@@ -6,9 +6,11 @@
 #   pip install -r lab_03/requirements.txt
 #   pip install -r lab_04/requirements.txt
 #
-# Lab 05–07 (PySpark / Delta) wymagają osobnego venv z Pythonem 3.11:
+# Lab 05–09 (PySpark / Delta / streaming) wymagają osobnego venv z Pythonem 3.11:
 #   py -3.11 -m venv .venv_spark
 #   .\.venv_spark\Scripts\activate
 #   pip install -r lab_05/requirements.txt
 #   pip install -r lab_06/requirements.txt
 #   pip install -r lab_07/requirements_delta.txt
+# Lab 8 korzysta z pakietów Lab 7.
+#   pip install -r lab_09/requirements_streaming.txt

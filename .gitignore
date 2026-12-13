@@ -25,7 +25,10 @@ lab_06/data/
 /data/
 lab_04/data/
 
-# Lab 07 — generowane lakehouse / warehouse Delta
+# Lab 07–09 — generowane lakehouse / warehouse Delta / streaming
 /lakehouse_data/
 lab_07/lakehouse_data/
 lab_07/spark-warehouse/
+lab_07/data/
+lab_08/spark-warehouse/
+lab_09/spark-warehouse/
